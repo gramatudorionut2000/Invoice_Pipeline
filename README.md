@@ -1,7 +1,3 @@
-# AI use disclaimer
-
-Large language models have been used in the development of this application, for fast-prototyping and error-checking. The readme file has been generated using LLMs, and manually reviewed and edited.
-
 # Invoice Processing Pipeline
 
 A Python-based invoice processing system that extracts, parses, classifies, and categorizes invoice data from images using OCR and rule-based engines.
